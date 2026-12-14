@@ -1,0 +1,3 @@
+timestamp,model,input_tokens,output_tokens,latency_ms
+2026-12-14T18:04:22.458386+00:00,gemini-2.5-flash,120,85,215.4
+2026-12-14T18:04:22.459172+00:00,gpt-4o,300,140,410.8

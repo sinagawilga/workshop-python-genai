@@ -1,0 +1,8 @@
+{
+  "model": "gemini-2.5-flash",
+  "scores": {
+    "math": 0.91,
+    "coding": 0.94
+  },
+  "total_samples": 500
+}

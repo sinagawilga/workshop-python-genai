@@ -1,0 +1,1 @@
+Transformer architecture uses self attention.
