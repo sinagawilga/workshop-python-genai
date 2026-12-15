@@ -1,0 +1,4 @@
+Streaming response for: Prompt Engineering Basics
+1. Pisahkan instruksi sistem dan data pengguna.
+2. Pantau jumlah token agar tetap di dalam batas konteks.
+3. Gunakan retry dan logging untuk keandalan produksi.
