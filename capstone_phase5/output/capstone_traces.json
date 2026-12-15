@@ -1,0 +1,16 @@
+[
+  {
+    "trace_id": "0f0ca7b9",
+    "session_id": "sess_capstone",
+    "query": "Bagaimana RAG dan memori bekerja bersama?",
+    "latency_ms": 8.53,
+    "history_turns": 2
+  },
+  {
+    "trace_id": "5d7083f6",
+    "session_id": "sess_capstone",
+    "query": "Bagaimana observability memantau latensi?",
+    "latency_ms": 8.52,
+    "history_turns": 4
+  }
+]
