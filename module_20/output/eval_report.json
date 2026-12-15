@@ -1,0 +1,28 @@
+{
+  "pass_rate": 0.6667,
+  "avg_latency_ms": 12.01,
+  "total_cost_usd": 6.6e-05,
+  "samples": [
+    {
+      "sample_id": "case_1",
+      "trace_id": "0b56b258",
+      "passed": true,
+      "latency_ms": 12.0,
+      "tokens": 17
+    },
+    {
+      "sample_id": "case_2",
+      "trace_id": "862722f8",
+      "passed": true,
+      "latency_ms": 12.02,
+      "tokens": 11
+    },
+    {
+      "sample_id": "case_3",
+      "trace_id": "9c0bcae8",
+      "passed": false,
+      "latency_ms": 12.0,
+      "tokens": 16
+    }
+  ]
+}
